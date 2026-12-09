@@ -123,8 +123,8 @@ Run the bundle regression check with:
 
 ## Known limits
 
-- There is not yet a hosted continuous-integration matrix for all three
-  platforms.
+- Pushing a `v*` tag runs `.github/workflows/release.yml`, which builds all three
+  platforms and publishes a GitHub release with the packages.
 - The Windows result is `Win32`; a native x64 target remains future work.
 - The macOS dependencies are arm64-only; Intel and universal builds are not
   currently supported.
